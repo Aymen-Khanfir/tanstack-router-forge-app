@@ -11,7 +11,7 @@ function App() {
   return (
     <div>
       {data ? data : 'Loading...'}
-      dadada
+      HMd ya rabi go go go go go
     </div>
   );
 }
