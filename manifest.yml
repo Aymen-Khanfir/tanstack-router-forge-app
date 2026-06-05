@@ -1,0 +1,29 @@
+modules:
+  confluence:spacePage:
+    - key: hello-world-space-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Hello World from Aymen Khanfir
+      route: hello-world-page
+  confluence:contentBylineItem:
+    - key: hello-world-content-byline
+      resource: main
+      resolver:
+        function: resolver
+      viewportSize: medium
+      title: Hello World from Aymen Khanfir
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/dist
+    tunnel:
+      port: 5173
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/46e75ab2-408d-4e46-a101-e1405a958960
